@@ -1,0 +1,30 @@
+# virtual environments
+.venv/
+.venv_tf/
+
+# python
+__pycache__/
+*.pyc
+
+# videos
+*.mp4
+*.avi
+*.mov
+
+# archives
+*.zip
+
+# datasets
+archive/
+dataset/
+data/
+
+# logs
+logs/
+
+# outputs
+output/
+tmp/
+
+# vscode
+.vscode/
